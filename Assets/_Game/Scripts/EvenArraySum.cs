@@ -25,7 +25,14 @@ public class EvenArraySum : MonoBehaviour
     /// <returns>Сумма чётных элементов массива</returns>
     private int SumEvens(int[] numbers)
     {
-        
-        return 0;
+        int sum = 0;
+        foreach (int number in numbers)
+        {
+            if (number % 2 == 0)
+            {
+                sum += number;
+            }
+        }
+        return sum;
     }
 }

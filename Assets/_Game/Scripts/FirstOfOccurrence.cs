@@ -33,8 +33,13 @@ public class FirstOfOccurrence : MonoBehaviour
         /// <returns>Индекс искомого числа в массиве или -1 если число отсуствует</returns>
         private int FirstOccurrence(int[] array, int value)
         {
-            // Реализуйте поиск первого вхождения элемента в массив и верните его индекс,
-            // если елемент не присуствует в массиве верните -1
+              for (int i = 0; i < array.Length; i++)
+        {
+            if (array[i] == value)
+            {
+                return i;
+            }
+        }
             return -1;
         }
 }

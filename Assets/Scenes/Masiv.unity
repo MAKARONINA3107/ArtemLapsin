@@ -579,6 +579,9 @@ GameObject:
   - component: {fileID: 647144736}
   - component: {fileID: 647144735}
   - component: {fileID: 647144739}
+  - component: {fileID: 647144740}
+  - component: {fileID: 647144741}
+  - component: {fileID: 647144742}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -679,6 +682,42 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a52d7c3d076fde141b84d7367581af41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &647144740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 647144734}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f3c1c594df0c084db034925c2e77812, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &647144741
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 647144734}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c31d9232d2df2749abc896dfe1a4481, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &647144742
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 647144734}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eca4dacc8bfcf944abd38740bdef3cde, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &929197666
@@ -838,7 +877,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 990088260}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 647144742}
+        m_TargetAssemblyTypeName: SelectionOfSort, Assembly-CSharp
+        m_MethodName: OnSelectionSort
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &990088260
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1548,7 +1599,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2038105905}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 647144741}
+        m_TargetAssemblyTypeName: FirstOfOccurrence, Assembly-CSharp
+        m_MethodName: OnFirstOccurrence
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2038105905
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1670,13 +1733,13 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 647144734}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 647144740}
+        m_TargetAssemblyTypeName: EvenArraySum, Assembly-CSharp
+        m_MethodName: Calculate
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
