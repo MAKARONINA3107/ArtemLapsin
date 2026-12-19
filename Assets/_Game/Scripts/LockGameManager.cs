@@ -18,7 +18,7 @@ public class LockGameManager : MonoBehaviour
     public int[] targetPins = { 5, 5, 5 };
 
     [Header("Настройки инструментов (Изменения пинов)")]
-    public int[] tool1Changes = { 2, 2, -2 };
+    public int[] tool1Changes = { 1, -1, 0 };
     public int[] tool2Changes = { -1, 2, -1 };
     public int[] tool3Changes = { -1, 1, 1 };
 
